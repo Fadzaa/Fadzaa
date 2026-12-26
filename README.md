@@ -1,8 +1,8 @@
 # Hi, I’m Fattah Anggit Al Dzakwan
 
-I’m an Android developer based in Jakarta. I work primarily with **Kotlin and Jetpack Compose** and have taken over production apps at two companies.
+I’m a software engineer based in Jakarta. I build mobile and web applications with Kotlin, Flutter and React.
 
-I’ve built features for GPS tracking, contactless payments and Bluetooth devices. I’m especially interested in keeping apps reliable on lower-end phones and making sure people don’t lose their work when the connection drops.
+I’ve taken over production apps at two companies, working on contactless payments, Bluetooth device pairing and GPS tracking. One problem I particularly enjoy solving is how to keep an app useful when the connection drops. For a field recording app, I built a queue that saves readings on the device and sends them when it’s back online.
 
 ## Selected team projects
 
