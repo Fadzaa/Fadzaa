@@ -1,62 +1,21 @@
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C367%20hrs%2055%20mins-blue?style=flat)
+# Hi, I’m Fattah Anggit Al Dzakwan
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20secs-blue?style=flat)
+I build Android apps with **Kotlin and Jetpack Compose** in Jakarta. I’ve taken over production apps at two companies, working on everything from contactless payments to GPS tracking.
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.96%20million%20lines%20of%20code-blue?style=flat)
+At **Pillar Technology Indonesia**, I work on an app that maps cellular signal strength. On long drives, the map used to accumulate enough points to crash lower-end phones. I fixed that by storing older readings in Room and drawing points in batches. I also built a queue that keeps unsent readings safe when the connection drops.
 
-**I'm a Night 🦉** 
+Previously, I worked on NFC payments, Bluetooth device pairing and iOS releases at **Fokus Teknologi Pembayaran**. I also co-founded **LumaChroma**, where I lead product development for VeilWarden.
 
-```text
-🌞 Morning                2815 commits        ██████░░░░░░░░░░░░░░░░░░░   24.92 % 
-🌆 Daytime                1776 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
-🌃 Evening                3616 commits        ████████░░░░░░░░░░░░░░░░░   32.01 % 
-🌙 Night                  3088 commits        ███████░░░░░░░░░░░░░░░░░░   27.34 % 
-```
-📅 **I'm Most Productive on Tuesday** 
+## Selected team projects
 
-```text
-Monday                   1440 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
-Tuesday                  1966 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
-Wednesday                1748 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
-Thursday                 1798 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
-Friday                   1712 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-Saturday                 1308 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-Sunday                   1323 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
-```
+| Project | My contribution |
+| --- | --- |
+| [LimaTrack](https://github.com/Fadzaa/limatrack) · Flutter | Led research into where street vendors can trade. Built the customer map, sign-in flow and [vendor onboarding](https://github.com/Fadzaa/limatrack-pedagang). |
+| [TutorKami](https://github.com/Fadzaa/tutorkami) · React | Drew on my experience as a self-taught developer to design the learning flow, write prompts and build the bilingual interface. |
+| [Neosantara](https://github.com/Fadzaa/react-techkomfest-noesantara) · React | Designed the visual system and built the gallery and navigation for a guide to Indonesian culture. |
 
+## Competitions and mentoring
 
-📊 **This Week I Spent My Time On** 
+I won **national silver at LKS Indonesia 2025** in IT Software Solution for Business. I now mentor students preparing for LKS, writing practice cases and reviewing their code.
 
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in Dart** 
-
-```text
-Dart                     15 repos            ███████░░░░░░░░░░░░░░░░░░   29.41 % 
-JavaScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-TypeScript               6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-PHP                      4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-Kotlin                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-```
-
-
-
-
- Last Updated on 21/09/2026 04:23:20 UTC
-<!--END_SECTION:waka-->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/fattahanggit/)
