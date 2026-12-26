@@ -1,10 +1,8 @@
 # Hi, I’m Fattah Anggit Al Dzakwan
 
-I build Android apps with **Kotlin and Jetpack Compose** in Jakarta. I’ve taken over production apps at two companies, working on everything from contactless payments to GPS tracking.
+I’m an Android developer based in Jakarta. I work primarily with **Kotlin and Jetpack Compose** and have taken over production apps at two companies.
 
-At **Pillar Technology Indonesia**, I work on an app that maps cellular signal strength. On long drives, the map used to accumulate enough points to crash lower-end phones. I fixed that by storing older readings in Room and drawing points in batches. I also built a queue that keeps unsent readings safe when the connection drops.
-
-Previously, I worked on NFC payments, Bluetooth device pairing and iOS releases at **Fokus Teknologi Pembayaran**. I also co-founded **LumaChroma**, where I lead product development for VeilWarden.
+I’ve built features for GPS tracking, contactless payments and Bluetooth devices. I’m especially interested in keeping apps reliable on lower-end phones and making sure people don’t lose their work when the connection drops.
 
 ## Selected team projects
 
